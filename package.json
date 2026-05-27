@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "firebase": "^10.7.1",
+    "node-fetch": "^3.3.2"
+  }
+}
